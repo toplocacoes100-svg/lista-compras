@@ -1,0 +1,20 @@
+LISTA DE COMPRAS - leitor de etiquetas (funciona sem o Claude)
+
+TESTAR NO PC: abra index.html no Chrome (a câmera só funciona em https ou localhost).
+
+PUBLICAR NO FIREBASE HOSTING:
+1. Instale uma vez:  npm install -g firebase-tools
+2. firebase login
+3. Dentro desta pasta:  firebase init hosting
+   - escolha um projeto (pode criar um novo, ex.: lista-compras-ronaldo)
+   - public directory:  .
+   - single-page app: No
+   - NÃO sobrescreva o index.html
+4. firebase deploy
+5. Abra o link https://SEU-PROJETO.web.app no celular.
+
+INSTALAR NO CELULAR:
+- Android (Chrome): menu ⋮ > Adicionar à tela inicial / Instalar app
+- iPhone (Safari): Compartilhar > Adicionar à Tela de Início
+
+Na 1ª leitura o app baixa o leitor de texto (alguns MB). Depois fica guardado no celular.
